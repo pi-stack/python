@@ -31,7 +31,7 @@ def bubble_sort(items: List[T]) -> List[T]:
       break
   return arr
 
-
+# add some comments for testing
 if __name__ == "__main__":
   sample = [64, 34, 25, 12, 22, 11, 90]
   print("Unsorted:", sample)
